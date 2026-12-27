@@ -7,6 +7,7 @@ mod calendar;
 mod date;
 mod day;
 mod easter;
+mod report;
 
 pub use calendar::{
     advent_sunday, ascension, ash_wednesday, baptism_of_the_lord, celebrations, christ_the_king,
@@ -20,3 +21,4 @@ pub use date::{
 };
 pub use day::{describe, ordinal, Day};
 pub use easter::{easter, julian_easter, julian_to_gregorian, orthodox_easter};
+pub use report::{day_report, year_report, CelebrationReport, DayReport, SeasonReport, YearReport};
