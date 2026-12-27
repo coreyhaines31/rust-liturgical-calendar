@@ -1,0 +1,13 @@
+[package]
+name = "churchyear"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Computes Western church-year dates and seasons (Roman Rite conventions) for years 1583 to 9999"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-liturgical-calendar"
+readme = "README.md"
+keywords = ["liturgical", "calendar", "easter", "church", "advent"]
+categories = ["date-and-time", "command-line-utilities"]
+
+[dependencies]
