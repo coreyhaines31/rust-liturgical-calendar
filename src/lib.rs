@@ -5,6 +5,7 @@
 
 mod calendar;
 mod date;
+mod day;
 mod easter;
 
 pub use calendar::{
@@ -17,4 +18,5 @@ pub use date::{
     check_year, days_between, days_in_month, is_leap_year, month_name, parse_date, parse_year,
     weekday_name, BadDate, Date, MAX_YEAR, MIN_YEAR,
 };
+pub use day::{describe, ordinal, Day};
 pub use easter::{easter, julian_easter, julian_to_gregorian, orthodox_easter};
