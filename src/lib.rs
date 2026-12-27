@@ -22,3 +22,8 @@ pub use date::{
 pub use day::{describe, ordinal, Day};
 pub use easter::{easter, julian_easter, julian_to_gregorian, orthodox_easter};
 pub use report::{day_report, year_report, CelebrationReport, DayReport, SeasonReport, YearReport};
+
+// Compiles and runs the README's Rust example as a doctest.
+#[cfg(doctest)]
+#[doc = include_str!("../README.md")]
+struct ReadmeDoctests;
